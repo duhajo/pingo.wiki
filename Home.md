@@ -1,1 +1,1 @@
-Welcome to the duhajo wiki!
+Demo: https://duhajo.herokuapp.com/
